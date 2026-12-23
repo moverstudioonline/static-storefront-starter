@@ -1,0 +1,26 @@
+{
+    "categories": [
+        {
+            "description": "Example category. People search for the category, not the exact model.",
+            "name": "Women's shoes",
+            "shopPath": "product-category/womens-shoes/",
+            "slug": "womens-shoes",
+            "storefrontPath": "categories/womens-shoes.html"
+        },
+        {
+            "description": "Example category, shown on the storefront as a card only.",
+            "name": "Men's shoes",
+            "shopPath": "product-category/mens-shoes/",
+            "slug": "mens-shoes",
+            "storefrontPath": "categories/index.html"
+        },
+        {
+            "description": "Example category, shown on the storefront as a card only.",
+            "name": "Accessories",
+            "shopPath": "product-category/accessories/",
+            "slug": "accessories",
+            "storefrontPath": "categories/index.html"
+        }
+    ],
+    "note": "Example data only. Categories live on the static storefront; models, sizes and ordering live in the hidden shop behind the click."
+}
