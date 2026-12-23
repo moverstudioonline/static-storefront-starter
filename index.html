@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Example Storefront — Static HTML Starter Demo</title>
+  <meta name="description" content="Example static HTML storefront: categories only in front, a hidden shop behind the click. Starter demo of the fast-storefront, hidden-engine architecture.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Example Storefront</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="categories/index.html">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contacts.html">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <h1>A fast storefront, an engine behind it</h1>
+      <p class="lead">
+        This is an example storefront. The public pages are static HTML:
+        home, categories, about, contacts. The shop itself — models, sizes,
+        ordering — lives behind the click, in a separate engine.
+      </p>
+      <p class="example-note">
+        Example content only. This demo shows the architecture principle;
+        it is not a working shop.
+      </p>
+
+      <section aria-labelledby="categories-heading">
+        <h2 id="categories-heading">Categories</h2>
+        <p>
+          People search for the category, not the exact model. Categories
+          live here, in the fast HTML; the model, size and cart live in
+          the shop behind.
+        </p>
+        <ul class="cards">
+          <li class="card">
+            <h3><a href="categories/womens-shoes.html">Women's shoes</a></h3>
+            <p>Example category page on the storefront.</p>
+          </li>
+          <li class="card">
+            <h3><a href="categories/index.html">Men's shoes</a></h3>
+            <p>Example category, shown as a card on the storefront.</p>
+          </li>
+          <li class="card">
+            <h3><a href="categories/index.html">Accessories</a></h3>
+            <p>Example category, shown as a card on the storefront.</p>
+          </li>
+        </ul>
+        <p><a class="button" href="categories/index.html">Browse all categories</a></p>
+      </section>
+
+      <section aria-labelledby="how-heading">
+        <h2 id="how-heading">How it works</h2>
+        <p>
+          A visitor finds the category here, then clicks through to the
+          hidden shop to look closely and buy. Nothing on this storefront
+          needs synchronising, because the shop behind is the single
+          source of truth.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>
+        Example Storefront — starter demo.
+        <span data-year>2026</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Decorative layer: inert, aria-hidden, never required content. -->
+  <div class="decor" aria-hidden="true" tabindex="-1"></div>
+
+  <script src="config.example.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

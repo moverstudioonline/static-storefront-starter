@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Example Storefront</title>
+  <meta name="description" content="About the example storefront: a static HTML front with categories only, and a hidden engine behind it for the shop or publishing.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Example Storefront</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="categories/index.html">Categories</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contacts.html">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <h1>About this example</h1>
+      <p class="lead">
+        Example content. This page shows where company information lives
+        in the architecture: on the static storefront, next to the
+        categories.
+      </p>
+
+      <section aria-labelledby="principle-heading">
+        <h2 id="principle-heading">The principle</h2>
+        <p>
+          In front, a fast static HTML storefront: home, categories,
+          about, contacts. Behind it, when an engine is needed,
+          WordPress for publishing or WordPress/WooCommerce for a shop —
+          isolated behind the storefront instead of being the storefront.
+        </p>
+        <p>
+          The storefront carries categories only. The shop behind is the
+          single source of truth, so there is nothing to synchronise
+          and no second copy to go stale.
+        </p>
+      </section>
+
+      <section aria-labelledby="demo-heading">
+        <h2 id="demo-heading">What this demo is</h2>
+        <p>
+          A starter demo of the principle, not a finished product and
+          not a working shop. The editing panel used in production is
+          not included here.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>
+        Example Storefront — starter demo.
+        <span data-year>2026</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Decorative layer: inert, aria-hidden, never required content. -->
+  <div class="decor" aria-hidden="true" tabindex="-1"></div>
+
+  <script src="config.example.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
