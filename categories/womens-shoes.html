@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Women's Shoes — Example Storefront</title>
+  <meta name="description" content="Example category page: women's shoes on a static HTML storefront. The category lives in the fast HTML; models, sizes and ordering are in the hidden shop behind the click.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Example Storefront</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="index.html" aria-current="page">Categories</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contacts.html">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <h1>Women's shoes</h1>
+      <p class="lead">
+        Example category page. People search for "women's shoes", not the
+        exact model in the exact size — so the category lives here, in
+        the fast HTML, and the model, size and cart live in the shop
+        behind the click.
+      </p>
+      <p class="example-note">
+        Example content only. The shop link below points to a placeholder
+        address from <code>config.example.js</code> — replace it with your
+        real hidden shop.
+      </p>
+
+      <section aria-labelledby="browse-heading">
+        <h2 id="browse-heading">Browse the category</h2>
+        <p>
+          Models, sizes and ordering are maintained only in the shop
+          behind, so what you see there is always current. There is no
+          second copy on this storefront to go stale.
+        </p>
+        <p>
+          <!-- Example link: placeholder shop address, set in config.example.js -->
+          <a class="button" href="https://example.com/shop/product-category/womens-shoes/" data-shop-link="product-category/womens-shoes/">See women's shoes in the shop</a>
+        </p>
+      </section>
+
+      <section aria-labelledby="more-heading">
+        <h2 id="more-heading">More categories</h2>
+        <p><a href="index.html">Back to all categories</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>
+        Example Storefront — starter demo.
+        <span data-year>2026</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Decorative layer: inert, aria-hidden, never required content. -->
+  <div class="decor" aria-hidden="true" tabindex="-1"></div>
+
+  <script src="../config.example.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

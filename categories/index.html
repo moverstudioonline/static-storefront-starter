@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Categories — Example Storefront</title>
+  <meta name="description" content="Example category index on a static HTML storefront. Categories only in front; models, sizes and ordering are in the hidden shop behind the click.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Example Storefront</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="index.html" aria-current="page">Categories</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contacts.html">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <h1>Categories</h1>
+      <p class="lead">
+        Example categories on the static storefront. Each category leads
+        to the hidden shop, where the models and sizes live.
+      </p>
+      <p class="example-note">
+        Example content only. Shop links point to a placeholder address
+        from <code>config.example.js</code> — replace it with your real
+        hidden shop.
+      </p>
+
+      <ul class="cards">
+        <li class="card">
+          <h2><a href="womens-shoes.html">Women's shoes</a></h2>
+          <p>Example category with its own storefront page.</p>
+          <p>
+            <!-- Example link: placeholder shop address, set in config.example.js -->
+            <a href="https://example.com/shop/product-category/womens-shoes/" data-shop-link="product-category/womens-shoes/">Open in the shop</a>
+          </p>
+        </li>
+        <li class="card">
+          <h2>Men's shoes</h2>
+          <p>Example category, shown as a card on the storefront.</p>
+          <p>
+            <!-- Example link: placeholder shop address, set in config.example.js -->
+            <a href="https://example.com/shop/product-category/mens-shoes/" data-shop-link="product-category/mens-shoes/">Open in the shop</a>
+          </p>
+        </li>
+        <li class="card">
+          <h2>Accessories</h2>
+          <p>Example category, shown as a card on the storefront.</p>
+          <p>
+            <!-- Example link: placeholder shop address, set in config.example.js -->
+            <a href="https://example.com/shop/product-category/accessories/" data-shop-link="product-category/accessories/">Open in the shop</a>
+          </p>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>
+        Example Storefront — starter demo.
+        <span data-year>2026</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Decorative layer: inert, aria-hidden, never required content. -->
+  <div class="decor" aria-hidden="true" tabindex="-1"></div>
+
+  <script src="../config.example.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
